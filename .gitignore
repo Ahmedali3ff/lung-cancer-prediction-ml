@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# pytest
+.pytest_cache/
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Large model files (kept in models/ but excluded from git if large)
+# models/*.joblib  -- we DO commit small models; uncomment to exclude
+
+# Secrets / credentials
+*.env
+secrets.yaml
+credentials.json
+api_keys.txt
+
+# Temporary files
+*.log
+*.tmp
+tmp/
