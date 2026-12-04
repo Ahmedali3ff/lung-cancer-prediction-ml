@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/banner.svg" alt="Lung Cancer Prediction" width="100%"/>
+</p>
+
 # Lung Cancer Prediction using Machine Learning
 
 > **CodeAlpha Machine Learning Internship — Task 4: Disease Prediction from Medical Data**
@@ -355,3 +359,10 @@ Tests cover:
 
 **Ahmedali3ff** — CodeAlpha Machine Learning Internship  
 Task 4: Disease Prediction from Medical Data
+
+## Results preview
+
+<p align="center">
+  <img src="reports/figures/roc_curve_final.png" alt="ROC curve of the final model" width="48%"/>
+  <img src="reports/figures/confusion_matrix_final.png" alt="Confusion matrix of the final model" width="48%"/>
+</p>
